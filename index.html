@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./imgs/pexels-asphotograpy-230544.jpg" type="image/x-icon">
+    <title>Curd System</title>
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <div class="img">
+    <div class="w-50 mx-auto py-5 child">
+        <h1 class="mb-5 text-light">Product mangament system</h1>
+        <div class="form-group mb-3">
+            <label for="ProductName " class="mb-3 text-light">Product Name:</label> 
+            <input type="text" id="ProductName" onkeyup="validationName()" class=" form-control bg-warning bg-opacity-25">
+            <p class="text-danger d-none" id="nameError">invaild Product Name hint (Start with a Capital letter from 4 to 8 letters!)</p>
+        </div>
+        <div class="form-group mb-3">
+            <label for="ProductPrice" class="mb-3 text-light">Product Price:</label>
+            <input type="number" id="ProductPrice" onkeyup="validationPrice()" class=" form-control bg-warning bg-opacity-25">
+            <p class="text-danger d-none" id="priceError">invaild Product Price hint (Start from 3 to 6 Numbers!)</p>
+        </div>
+        <div class="form-group mb-3">
+            <label for="ProductCate" class="mb-3 text-light">Product Category:</label>
+            <input type="text" id="ProductCate" onkeyup="validationCategory()" class=" form-control bg-warning bg-opacity-25">
+            <p class="text-danger d-none" id="categoryError">invaild Category hint (Start with a Capital letter from 2 to 8 letters!)</p>
+        </div>
+        <div class="form-group mb-3">
+            <label for="ProductDesc" class="mb-3 text-light">Product Describtion:</label>
+            <input type="text" id="ProductDesc" onkeyup="validationDescribtion()" class=" form-control bg-warning bg-opacity-25">
+            <p class="text-danger d-none" id="describtionError">invaild Describtion hint (Start with a Capital letter from 4 to 8 letters!)</p>
+        </div>
+        <button type="submit" id="mainBtn" onclick="addProduct()" class=" btn btn-outline-info mt-5">Add Product</button>
+    
+    <div class="w-50 mb-5">
+        <label for="Search" class="text-light mb-2 mt-5">Search</label>
+        <input type="search" oninput="searchProduct(this.value)" id="Search" class="form-control bg-warning bg-opacity-25">
+    </div>
+        <div class="table-responsive">
+            <table class="table">
+            <thead>
+               <tr> 
+                <th>index</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Category</th>
+                <th>Describtion</th>
+                <th>Update</th>
+                <th>Delete</th>
+               </tr>
+            </thead>
+        <tbody id="Tbody">
+        </tbody>
+        </table>
+        </div>
+    </div>
+    <div class="bg-warning bg-opacity-25 text-light py-1 pt-2 fixed-buttom text-center ">
+        <footer> 
+            <p>&copy; 2025. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="./JS/main.js"></script>
+</body>
+</html>
+
+
+
